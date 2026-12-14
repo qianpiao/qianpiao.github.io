@@ -414,6 +414,12 @@ redirect_from:
       Jinhan Chen, Jianchun Liu, Hongli Xu, Xianjun Gao, <strong>Qianpiao Ma</strong>, Zhenguo Ma<br>
       <em>IEEE International Symposium on Parallel and Distributed Processing with Applications (ISPA), Kuala Lumpur, Malaysia, 2026</em>
     </div>
+
+    <div class="entry">
+    - <strong>Deterministic computing power networking: Architecture, technologies and prospects</strong> [<strong><a href="https://ieeexplore.ieee.org/abstract/document/11804777" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/Deterministic Computing Power Networking_ Architecture,_Technologies and Prospects.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/Deterministic.html" target="_blank">BIB</a></strong>]<br>
+      Qingmin Jia, Yujiao Hu, Xiaomao Zhou, <strong>Qianpiao Ma</strong>, Kai Guo, Huayu Zhang, Renchao Xie, Tao Huang, Yunjie Liu<br>
+      <em>China Communications, 2026, 23(9), 23-36</em>
+    </div>
     
     <strong>2025</strong>
 
@@ -463,12 +469,6 @@ redirect_from:
     - <strong>Dynamic Task Offloading and Resource Allocation for Energy-Harvesting End-Edge-Cloud Computing Systems</strong> [<strong><a href="https://www.sciencedirect.com/science/article/abs/pii/S1383762125001419" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/Dynamic_task_offloading_and_resource_allocation_for_energy-harvesting_end–edge–cloud_computing_systems.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/DTORA.html" target="_blank">BIB</a></strong>]<br>
       Xiaozhu Song, <strong>Qianpiao Ma</strong>, Zheng Gan, Liying Li, Peijin Cong, and Junlong Zhou<br>
       <em>Journal of Systems Architecture: Embedded Software Design, 2025, 103469</em><span class="ccf-badge">CCF-B</span>
-    </div>
-    
-    <div class="entry">
-    - <strong>Deterministic computing power networking: Architecture, technologies and prospects</strong> [<strong><a href="http://www.cic-chinacommunications.cn/EN/10.23919/JCC.ja.2024-0561" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/Deterministic Computing Power Networking_ Architecture,_Technologies and Prospects.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/Deterministic.html" target="_blank">BIB</a></strong>]<br>
-      Qingmin Jia, Yujiao Hu, Xiaomao Zhou, <strong>Qianpiao Ma</strong>, Kai Guo, Huayu Zhang, Renchao Xie, Tao Huang, Yunjie Liu<br>
-      <em>China Communications, 2025</em>
     </div>
     
     <strong>2024</strong>
