@@ -51,6 +51,7 @@ redirect_from:
   <tr style="border: none;">
     <td style="border: none; padding: 8px;">🎉 2026.12</td>
     <td style="border: none; padding: 8px;">One paper <strong>DeSFL</strong> about decentralized split federated learning accepted by <strong>IPDPS 2027</strong>.</td>
+  </tr>
   <tr style="border: none;">
     <td style="border: none; padding: 8px;">🎉 2026.12</td>
     <td style="border: none; padding: 8px;">My co-authored paper <strong>FedMLLM</strong> about federated fine-tuning MLLM accepted by <strong>IEEE TKDE</strong>.</td>
