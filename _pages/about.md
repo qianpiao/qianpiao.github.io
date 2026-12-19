@@ -50,6 +50,9 @@ redirect_from:
 <table id="news-table" style="border-collapse: collapse; width: 100%; border: none; font-size: 14px;">
   <tr style="border: none;">
     <td style="border: none; padding: 8px;">🎉 2026.12</td>
+    <td style="border: none; padding: 8px;">One paper <strong>DeSFL</strong> about decentralized split federated learning accepted by <strong>IPDPS 2027</strong>.</td>
+  <tr style="border: none;">
+    <td style="border: none; padding: 8px;">🎉 2026.12</td>
     <td style="border: none; padding: 8px;">My co-authored paper <strong>FedMLLM</strong> about federated fine-tuning MLLM accepted by <strong>IEEE TKDE</strong>.</td>
   </tr>
   <tr style="border: none;">
@@ -291,17 +294,23 @@ redirect_from:
       <strong>Qianpiao Ma</strong>, Xiaozhu Song, Junlong Zhou, Haibo Wang, Yunming Liao, Jianchun Liu, Hongli Xu<br>
       <em>IEEE Transactions on Networking (TON), 2026, 34: 2165-2180</em><span class="ccf-badge">CCF-A</span>
     </div>
-
-    <div class="entry">
-    - <strong>Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models</strong> [<strong><a href="https://dl.acm.org/doi/full/10.1145/3832810.3832835" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/FeDiSyn.html" target="_blank">BIB</a></strong>]<br>
-      <strong>Qianpiao Ma</strong>, Xiaozhu Song, Junlong Zhou, Yue Zeng, Jianchun Liu, Huaqing Tu<br>
-      <em>International Conference on Parallel Processing (ICPP), Singapore, 2026: 1211-1221</em><span class="ccf-badge">CCF-B</span>
-    </div>
     
     <div class="entry">
     - <strong>DySTop: Dynamic Staleness Control and Topology Construction for Asynchronous Decentralized Federated Learning</strong> [<strong><a href="https://ieeexplore.ieee.org/document/11415304" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/DySTop_Dynamic_Staleness_Control_and_Topology_Construction_for_Asynchronous_Decentralized_Federated_Learning.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/DySTop.html" target="_blank">BIB</a></strong>]<br>
       Yizhou Shi, <strong>Qianpiao Ma*</strong>, Yan Xu, Junlong Zhou, Ming Hu, Yunming Liao, Hongli Xu<br>
       <em>IEEE Transactions on Mobile Computing (TMC), 2026, 25(8): 11662-11678</em><span class="ccf-badge">CCF-A</span>
+    </div>
+
+    <div class="entry">
+    - <strong>Decentralized Split Federated Learning: A Theoretically Guaranteed Approach</strong> <br>
+      Ziying Cai, <strong>Qianpiao Ma*</strong>, Yue Zeng, Junlong Zhou, Yunming Liao, Hongli Xu<br>
+      <em>IEEE International Parallel and Distributed Processing Symposium (IPDPS), Seattle, USA, 2027</em><span class="ccf-badge">CCF-B</span>
+    </div>
+
+    <div class="entry">
+    - <strong>Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models</strong> [<strong><a href="https://dl.acm.org/doi/full/10.1145/3832810.3832835" target="_blank">Link</a></strong>][<strong><a href="https://qianpiao.github.io/files/Scaling Synthetic-Image Pre-Training for Federated Fine-Tuning of Large Vision Models.pdf" target="_blank">PDF</a></strong>][<strong><a href="https://qianpiao.github.io/cite/FeDiSyn.html" target="_blank">BIB</a></strong>]<br>
+      <strong>Qianpiao Ma</strong>, Xiaozhu Song, Junlong Zhou, Yue Zeng, Jianchun Liu, Huaqing Tu<br>
+      <em>International Conference on Parallel Processing (ICPP), Singapore, 2026: 1211-1221</em><span class="ccf-badge">CCF-B</span>
     </div>
 
     <div class="entry">
@@ -363,6 +372,14 @@ redirect_from:
   <div class="tab-content full-content">
     <div class="entry">
     <span style="font-size:16px"><strong><em>(Corresponding author *)</em></strong> </span>
+    </div>
+
+    <strong>2027</strong>
+
+    <div class="entry">
+    - <strong>Decentralized Split Federated Learning: A Theoretically Guaranteed Approach</strong> <br>
+      Ziying Cai, <strong>Qianpiao Ma*</strong>, Yue Zeng, Junlong Zhou, Yunming Liao, Hongli Xu<br>
+      <em>IEEE International Parallel and Distributed Processing Symposium (IPDPS), Seattle, USA, 2027</em><span class="ccf-badge">CCF-B</span>
     </div>
 
     <strong>2026</strong>
